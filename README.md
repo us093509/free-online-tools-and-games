@@ -33,7 +33,6 @@ Every site is available in **22 languages**: العربية · English · Franç
 | Site | What it does | Open |
 |---|---|---|
 | **Game Kids** | 24 free kids games, no download | [game-kids-5oj.pages.dev](https://game-kids-5oj.pages.dev/) |
-| **Retro Mobile Games** | Classic phone games reborn — Snake, Temple Jewels & more, classic + stronger versions | [retro-mobile-games.us93509.workers.dev](https://retro-mobile-games.us93509.workers.dev/) |
 
 ## ✨ Muse AI Invite Codes
 
