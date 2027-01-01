@@ -42,6 +42,6 @@ const tools=[
 const more=[
 ["Game Kids","24 free kids games, no download.","Pick a game and play right away on phone or computer.","https://game-kids-5oj.pages.dev/"],
 ["Muse AI Codes","Fresh Muse AI invite codes, copy in one tap.","Open it, copy a code, and use it when signing up for Muse.","https://muse-ai-codes-298.pages.dev/"]];
-function render(id,items){document.getElementById(id).innerHTML=items.map(x=>`<article class="card"><img loading="lazy" src="${x[3]}og-image.${x[0]==="Muse AI Codes"?"svg":"png"}" alt="${x[0]} preview"><h3>${x[0]}</h3><p>${x[1]}</p><p class="use"><b>How to use:</b> ${x[2]}</p><a class="btn" href="${x[3]}" target="_blank" rel="noopener">Open ${x[0]} →</a></article>`).join("")}
+function render(id,items){document.getElementById(id).innerHTML=items.map(x=>`<article class="card"><img loading="lazy" src="${x[0]==="Text to Speech Pro"?x[3]+"og.png":x[3]+"og-image."+(x[0]==="Muse AI Codes"?"svg":"png")}" alt="${x[0]} preview"><h3>${x[0]}</h3><p>${x[1]}</p><p class="use"><b>How to use:</b> ${x[2]}</p><a class="btn" href="${x[3]}" target="_blank" rel="noopener">Open ${x[0]} →</a></article>`).join("")}
 render("tools",tools);render("more",more);
 </script></body></html>
