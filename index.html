@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Online Tools & Games — How to Use</title>
+<meta name="description" content="Free online tools and games in 22 languages. Open a link, use it in your browser, no install and no sign-up.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f6f3ec;color:#1d2433}
+header{padding:56px 20px 28px;text-align:center}h1{font-size:clamp(30px,6vw,54px);margin:0 0 12px;letter-spacing:-.03em}
+.sub{max-width:760px;margin:auto;color:#5b6474;font-size:18px;line-height:1.6}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}.badge{background:#fff;border:1px solid #e3ddd0;border-radius:999px;padding:7px 13px;font-size:14px}
+main{max-width:1120px;margin:auto;padding:20px}h2{margin:34px 4px 14px;font-size:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #e7e0d2;border-radius:18px;padding:18px;box-shadow:0 8px 24px rgba(60,45,20,.06)}
+.card h3{margin:0 0 8px;font-size:20px}.card p{margin:0 0 10px;color:#4d5668;line-height:1.55}.use{font-size:14px;background:#fbf7ee;border-radius:10px;padding:9px 11px}
+a.btn{display:inline-block;margin-top:13px;background:#173f35;color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;font-weight:700}
+footer{text-align:center;color:#6a7282;padding:38px 20px 54px}
+</style></head><body>
+<header><h1>Free Online Tools & Games 🌍</h1>
+<p class="sub">Fast, free websites that work right in your browser in <b>22 languages</b>. Pick a tool, open its link, and start using it — no install, no sign-up.</p>
+<div class="badges"><span class="badge">22 languages</span><span class="badge">No install</span><span class="badge">No sign-up</span><span class="badge">Phone & computer</span></div></header>
+<main>
+<h2>🛠️ Everyday tools</h2><div class="grid" id="tools"></div>
+<h2>🎮 Games & codes</h2><div class="grid" id="more"></div>
+</main><footer>New free tools and games are added regularly. Bookmark this page to find them again ⭐</footer>
+<script>
+const tools=[
+["ToolQo","Many free tools in one place.","Open it, choose a tool, type or paste, and get your result instantly.","https://toolqo.pages.dev/"],
+["SpeedQo","Test your internet speed.","Tap Start and wait a few seconds for download, upload and ping.","https://speedqo.pages.dev/"],
+["QrQo","Create QR codes.","Paste a link or text, customize the code, then download it.","https://qrqo.pages.dev/"],
+["ImgQo","Edit, compress and convert images.","Upload an image, pick the tool, adjust, and download the result.","https://imgqo.pages.dev/"],
+["PdfQo","Merge, split and edit PDF files.","Upload your PDF, choose merge, split or convert, then download.","https://pdfqo.pages.dev/"],
+["WordQo","Word counter and text tools.","Paste your text to count words and characters or clean it up.","https://wordqo.pages.dev/"],
+["PassQo","Strong password generator.","Choose length and symbols, generate, and copy your password.","https://passqo.pages.dev/"],
+["UnitQo","Convert units and measurements.","Pick what to convert, enter the number, and read the result.","https://unitqo.pages.dev/"],
+["Photo Editor","Edit photos and remove backgrounds.","Upload a photo, edit or remove the background, then download.","https://photo-editor-bg.pages.dev/"],
+["Age Calculator","Your age in years, months and days.","Enter your birth date and see your exact age.","https://age-calculator-pro-eu9.pages.dev/"],
+["Currency Converter","Live currency exchange rates.","Enter an amount, choose two currencies, and see the conversion.","https://currency-converter-pro-1p5.pages.dev/"],
+["BMI Calculator","Body mass index and health range.","Enter height and weight to see your BMI and its range.","https://bmi-calculator-pro.pages.dev/"],
+["Translate","Translate between 82 languages.","Type or paste text, choose languages, and copy the translation.","https://translate-pro-7oc.pages.dev/"],
+["Text to Speech Pro","Turn text into natural voice, MP3 download.","Paste text, pick a voice, listen, and download the MP3.","https://text-to-speech-pro.pages.dev/"],
+["Developer Tools","38 tools for developers.","Pick a tool, paste your code or data, and copy the output.","https://developer-tools-directory.pages.dev/"],
+["Website to App","Turn any website into a phone app shortcut.","Paste a website link and follow the steps to add it to your phone.","https://website-to-app.pages.dev/"],
+["Video Downloader","Download TikTok & Facebook videos, no watermark.","Paste the video link and tap download.","https://video-downloader-pro-a96.pages.dev/"]];
+const more=[
+["Game Kids","24 free kids games, no download.","Pick a game and play right away on phone or computer.","https://game-kids-5oj.pages.dev/"],
+["Muse AI Codes","Fresh Muse AI invite codes, copy in one tap.","Open it, copy a code, and use it when signing up for Muse.","https://muse-ai-codes-298.pages.dev/"]];
+function render(id,items){document.getElementById(id).innerHTML=items.map(x=>`<article class="card"><h3>${x[0]}</h3><p>${x[1]}</p><p class="use"><b>How to use:</b> ${x[2]}</p><a class="btn" href="${x[3]}" target="_blank" rel="noopener">Open ${x[0]} →</a></article>`).join("")}
+render("tools",tools);render("more",more);
+</script></body></html>
