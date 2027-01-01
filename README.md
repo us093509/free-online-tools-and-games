@@ -25,7 +25,6 @@ Every site is available in **22 languages**: العربية · English · Franç
 | **Text to Speech Pro** | Turn text into natural voice, MP3 download | [text-to-speech-pro.pages.dev](https://text-to-speech-pro.pages.dev/) |
 | **Developer Tools** | 38 tools for developers | [developer-tools-directory.pages.dev](https://developer-tools-directory.pages.dev/) |
 | **Website to App** | Turn any website into a phone app shortcut | [website-to-app.pages.dev](https://website-to-app.pages.dev/) |
-| **PhoneCode Studio** | Code editor with a live virtual phone preview | [phonecode.pages.dev](https://phonecode.pages.dev/) |
 | **Video Downloader** | Download TikTok & Facebook videos, no watermark | [video-downloader-pro-a96.pages.dev](https://video-downloader-pro-a96.pages.dev/) |
 
 ## 🎮 Games
